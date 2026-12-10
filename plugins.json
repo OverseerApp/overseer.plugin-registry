@@ -1,25 +1,43 @@
 [{
-    "name": "Print Guard", 
+    "name": "Print Guard",
     "author": "Overseer",
     "description": "3D printing failure detection using the Print Guard ML model by Oliver Bravery.",
     "license": "GPL-2.0",
-    "githubRepository": "https://github.com/OverseerApp/overseer.print-guard"
+    "githubRepository": "https://github.com/OverseerApp/overseer.print-guard",
+    "contract": "2"
 }, {
     "name": "OctoPrint",
     "author": "Overseer",
     "description": "OctoPrint integration for Overseer.",
     "license": "AGPL-3.0",
-    "githubRepository": "https://github.com/OverseerApp/overseer.octoprint"
+    "githubRepository": "https://github.com/OverseerApp/overseer.octoprint",
+    "contract": "2"
 }, {
     "name": "RepRapFirmware",
     "author": "Overseer",
     "description": "RepRapFirmware integration for Overseer.",
     "license": "AGPL-3.0",
-    "githubRepository": "https://github.com/OverseerApp/overseer.reprapfirmware"
+    "githubRepository": "https://github.com/OverseerApp/overseer.reprapfirmware",
+    "contract": "2"
 }, {
     "name": "ELEGOO",
     "author": "Overseer",
     "description": "ELEGOO integration for Overseer.",
     "license": "AGPL-3.0",
-    "githubRepository": "https://github.com/OverseerApp/overseer.elegoo"
+    "githubRepository": "https://github.com/OverseerApp/overseer.elegoo",
+    "contract": "2"
+}, {
+    "name": "Moonraker",
+    "author": "Overseer",
+    "description": "Moonraker integration for Overseer.",
+    "license": "AGPL-3.0",
+    "githubRepository": "https://github.com/OverseerApp/overseer.moonraker",
+    "contract": "2"
+}, {
+    "name": "Bambu Lab",
+    "author": "Overseer",
+    "description": "Bambu Lab integration for Overseer.",
+    "license": "AGPL-3.0",
+    "githubRepository": "https://github.com/OverseerApp/overseer.bambu-lab",
+    "contract": "2"
 }]
