@@ -1,4 +1,5 @@
 [{
+    "id": "overseer.print-guard",
     "name": "Print Guard",
     "author": "Overseer",
     "description": "3D printing failure detection using the Print Guard ML model by Oliver Bravery.",
@@ -6,6 +7,7 @@
     "githubRepository": "https://github.com/OverseerApp/overseer.print-guard",
     "contract": "2"
 }, {
+    "id": "overseer.octoprint",
     "name": "OctoPrint",
     "author": "Overseer",
     "description": "OctoPrint integration for Overseer.",
@@ -13,6 +15,7 @@
     "githubRepository": "https://github.com/OverseerApp/overseer.octoprint",
     "contract": "2"
 }, {
+    "id": "overseer.reprapfirmware",
     "name": "RepRapFirmware",
     "author": "Overseer",
     "description": "RepRapFirmware integration for Overseer.",
@@ -20,6 +23,7 @@
     "githubRepository": "https://github.com/OverseerApp/overseer.reprapfirmware",
     "contract": "2"
 }, {
+    "id": "overseer.elegoo",
     "name": "ELEGOO",
     "author": "Overseer",
     "description": "ELEGOO integration for Overseer.",
@@ -27,6 +31,7 @@
     "githubRepository": "https://github.com/OverseerApp/overseer.elegoo",
     "contract": "2"
 }, {
+    "id": "overseer.moonraker",
     "name": "Moonraker",
     "author": "Overseer",
     "description": "Moonraker integration for Overseer.",
@@ -34,6 +39,7 @@
     "githubRepository": "https://github.com/OverseerApp/overseer.moonraker",
     "contract": "2"
 }, {
+    "id": "overseer.bambulab",
     "name": "Bambu Lab",
     "author": "Overseer",
     "description": "Bambu Lab integration for Overseer.",
